@@ -1,0 +1,146 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.hint {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #ff7a18;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffb347;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.attempts {
+  margin-top: 5px;
+  font-size: 14px;
+  opacity: 0.8;
+} */
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(30deg,blue, lightblue, lightblue, blue);
+}
+
+.container{
+    height: 50%;
+    width: 30%;
+    background-color:blueviolet;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px 0.3px;
+}
+
+.card{
+      gap: 20px;
+      flex-direction: column;
+}
+.card>p{
+    font-size: 25px;
+color: whitesmoke;
+}
+
+.card>input{
+   width: 100%;
+   padding: 20px;
+   font-size: 20px;
+   color: gray;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: blue;
+}
+
+button:hover{
+    background-color: darkblue;
+    cursor: pointer;
+}
+
+h1{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
